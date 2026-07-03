@@ -9,6 +9,10 @@ model loads and scans text. It fetches the Rampart ONNX model, tokenizer
 vocabulary, and model config directly from Hugging Face, then shows both a
 redacted view and a reveal view for detected spans.
 
+Try it here:
+
+https://ldenoue.github.io/rampart-pii-web-demo/
+
 ## Suggested Repo Name
 
 Best fit: `rampart-pii-web-demo`
