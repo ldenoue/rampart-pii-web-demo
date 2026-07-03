@@ -82,6 +82,37 @@ button.primary:hover:not(:disabled) {
   padding: 8px 2px;
 }
 
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.github-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--ink);
+  background: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+}
+
+.github-link:hover {
+  border-color: #b7c5ca;
+  background: #fff;
+}
+
+.github-link svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
 .eyebrow {
   margin: 0 0 6px;
   color: var(--accent);
