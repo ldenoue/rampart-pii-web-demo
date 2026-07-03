@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rampart PII Scanner</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <main class="app">
+      <section class="workspace" aria-label="PII scanner">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">ONNX Runtime Web Worker</p>
+            <h1>Rampart PII Scanner</h1>
+          </div>
+          <div class="status" id="status" role="status" aria-live="polite">
+            Loading model
+          </div>
+        </header>
+
+        <div class="editor-grid">
+          <section class="panel input-panel">
+            <div class="panel-header">
+              <h2>Input</h2>
+              <button id="sampleButton" type="button">Sample</button>
+            </div>
+            <textarea id="textInput" spellcheck="false">Hi, I'm Ada Lovelace. Email me at ada@example.com or call +1 (415) 555-0123. I live at 42 Market Street, San Francisco, CA 94105.</textarea>
+            <div class="actions">
+              <button id="scanButton" class="primary" type="button" disabled>Scan text</button>
+              <button id="clearButton" type="button">Clear</button>
+            </div>
+          </section>
+
+          <section class="panel output-panel">
+            <div class="panel-header">
+              <h2>Redacted</h2>
+              <div class="output-tools">
+                <span id="latency" class="muted"></span>
+                <button id="revealButton" type="button" disabled>Reveal</button>
+              </div>
+            </div>
+            <pre id="maskedText" class="masked" aria-live="polite"></pre>
+          </section>
+        </div>
+
+        <section class="panel detections-panel">
+          <div class="panel-header">
+            <h2>Detected PII</h2>
+            <span id="count" class="muted">0 spans</span>
+          </div>
+          <div id="detections" class="detections empty">No detections yet.</div>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
